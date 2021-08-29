@@ -15,7 +15,7 @@ Maximum number of RSS Queues: 4
 Priority & VLAN: Both enabled
 Receive Buffers: 512
 Receive Side Scaling: Enabled
-Recv Segment Coalescing (IPv4): Disabled (!!!)
+Recv Segment Coalescing (IPv4): Disabled (!!!) https://rog.asus.com/forum/showthread.php?106476-Aquantia-10Gbe-fix-by-disabling-one-advanced-setting-on-the-chip-thru-device-manager!
 Recv Segment Coalescing (IPv6): Enabled
 TCP/UDP Checksum Offload (IPv4): Rx & Tx Enabled
 TCP/UDP Checksum Offload (IPv6): Rx & Tx Enabled
